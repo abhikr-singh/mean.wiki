@@ -10,5 +10,13 @@ Database used: MongoDB
 
 |Key|type|constraint|
 |---|---|---|
-|Name|string|NA
-|email|string|unique 
+|Name|string|NA|
+|User ID No.|string|unique|
+|email|string|unique|
+|Mobile No.|string|unique|
+|Password|string|unique|
+|Profile creation date|string|NA|
+|Billing Add.|string|unique|
+|Shipping Add.|string|NA|
+|Login Time|string|NA|
+|Logout Time|string|NA|
