@@ -1,4 +1,3 @@
-# Database schema
 Database used: MongoDB
 ## Collections
 ### user
@@ -28,3 +27,7 @@ Database used: MongoDB
 |title|string|NA|
 |quantity|string|NA|
 |description|string|NA|
+|category|string|NA|
+|size|string|NA|
+|price|double|NA|
+|region|string|NA|
