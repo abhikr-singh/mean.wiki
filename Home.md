@@ -10,13 +10,13 @@ Database used: MongoDB
 
 |Key|type|constraint|
 |---|---|---|
-|Name|string|NA|
-|User ID No.|string|unique|
+|name|string|NA|
+|user_id|string|unique|
 |email|string|unique|
-|Mobile No.|string|unique|
-|Password|string|unique|
-|Profile creation date|string|NA|
-|Billing Add.|string|unique|
-|Shipping Add.|string|NA|
-|Login Time|string|NA|
-|Logout Time|string|NA|
+|mobile|string|unique|
+|password|string|unique|
+|rofile_creation_date|string|NA|
+|billing_address|string|unique|
+|shipping_address|string|NA|
+|login_time|string|NA|
+|logout_time|string|NA|
