@@ -10,8 +10,8 @@ Database used: MongoDB
 
 |Key|type|constraint|
 |---|---|---|
-|name|string|NA|
 |_id|string|unique|
+|name|string|NA|
 |email|string|unique|
 |mobile|string|unique|
 |password|string|unique|
