@@ -20,3 +20,10 @@ Database used: MongoDB
 |shipping_address|string|NA|
 |login_time|string|NA|
 |logout_time|string|NA|
+
+
+###user_session
+|key|type|constraint|
+|---|---|---|
+|login_token|string|NA|
+|otp_forget_password|string|NA|
