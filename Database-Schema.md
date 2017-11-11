@@ -10,12 +10,13 @@ Database used: MongoDB
 |email|string|unique|
 |mobile|string|unique|
 |password|string|unique|
-|rofile_creation_date|string|NA|
+|profile_creation_date|string|NA|
 |billing_address|string|unique|
 |shipping_address|string|NA|
 |login_time|string|NA|
 |logout_time|string|NA|
 |token|string|NA|
+|token_expire_time|string|NA
 |otp|string|NA|
 |otp_expire_time|date&time|NA|
 
