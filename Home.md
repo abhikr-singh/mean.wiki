@@ -25,5 +25,5 @@ Database used: MongoDB
 ### user_session
 |key|type|constraint|
 |---|---|---|
-|login_token|string|NA|
-|otp_forget_password|string|NA|
+|token|string|NA|
+|otp|string|NA|
