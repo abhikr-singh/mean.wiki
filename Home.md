@@ -22,7 +22,7 @@ Database used: MongoDB
 |logout_time|string|NA|
 
 
-###user_session
+### user_session
 |key|type|constraint|
 |---|---|---|
 |login_token|string|NA|
