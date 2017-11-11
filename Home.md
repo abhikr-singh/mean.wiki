@@ -11,7 +11,7 @@ Database used: MongoDB
 |Key|type|constraint|
 |---|---|---|
 |name|string|NA|
-|user_id|string|unique|
+|_id|string|unique|
 |email|string|unique|
 |mobile|string|unique|
 |password|string|unique|
@@ -20,10 +20,15 @@ Database used: MongoDB
 |shipping_address|string|NA|
 |login_time|string|NA|
 |logout_time|string|NA|
-
-
-### user_session
-|key|type|constraint|
-|---|---|---|
 |token|string|NA|
 |otp|string|NA|
+|otp_expire_time|date&time|NA|
+
+### product
+|Key|type|constraint|
+|---|---|---|
+|_id|string|unique|
+|name|string|unique|
+|title|string|NA|
+|quantity|string|NA|
+|description|string|NA|
